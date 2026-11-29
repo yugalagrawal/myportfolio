@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowDown, FolderKanban, Building2, ArrowLeftRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, BookOpen, FolderKanban, Building2, ArrowLeftRight, Rocket } from "lucide-react";
 import { profile } from "@/data/profile";
 import { AboutBody } from "./About";
 import dynamic from "next/dynamic";
@@ -175,13 +175,22 @@ export default function Hero() {
             type="button"
             onClick={() => setShowAbout((v) => !v)}
             aria-pressed={showAbout}
-            aria-label={showAbout ? "Back to intro" : "Swap to About me"}
-            title={showAbout ? "Back to intro" : "About me"}
+            aria-label={showAbout ? "Back to intro" : "Know more about me"}
+            title={showAbout ? "Back to intro" : "Click to know more about me"}
             className="absolute -top-11 right-0 sm:top-[calc(50%-10px)] sm:-translate-y-1/2 sm:-right-14 inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/15 bg-white/[0.05] backdrop-blur transition-colors hover:bg-white/10 hover:border-white/30"
             style={{ color: "var(--text-2)" }}
           >
-            <ArrowLeftRight size={16} aria-hidden="true"
-              className={`transition-transform duration-300 ${showAbout ? "rotate-180" : ""}`} />
+            {!showAbout && (
+              <span aria-hidden="true" className="absolute inset-0 rounded-full border animate-ping" style={{ borderColor: "rgba(129,140,248,0.55)", animationDuration: "2.2s" }} />
+            )}
+            <motion.span
+              aria-hidden="true"
+              className="relative inline-flex"
+              animate={showAbout ? { x: 0, rotate: 180 } : { x: [0, 3, -3, 3, 0] }}
+              transition={showAbout ? { duration: 0.3 } : { duration: 1.4, repeat: Infinity, repeatDelay: 1.2, ease: "easeInOut" }}
+            >
+              <ArrowLeftRight size={16} />
+            </motion.span>
           </button>
         <h1
           className="font-black leading-none tracking-tight mb-5"
@@ -275,6 +284,51 @@ export default function Hero() {
             <FolderKanban size={15} />
             View My Projects
           </button>
+        </motion.div>
+
+        {/* Quick look: the newest build and the two sections that live in the menu, one tap each */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+          className="mt-4 w-full max-w-md mx-auto flex flex-col gap-3"
+        >
+          <a
+            href="/projects/jobping"
+            className="group flex items-center gap-3 rounded-2xl px-4 py-3 text-left transition-colors"
+            style={{ background: "rgba(99,91,255,0.10)", border: "1px solid rgba(99,91,255,0.28)" }}
+          >
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl" style={{ background: "rgba(99,91,255,0.18)", color: "var(--accent-text)" }}>
+              <Rocket size={18} />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="flex items-center gap-2 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.92)" }}>
+                JobPing
+                <span className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold" style={{ background: "rgba(34,197,94,0.15)", color: "#4ade80" }}>
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#4ade80] animate-pulse" aria-hidden /> Live
+                </span>
+              </span>
+              <span className="block text-xs" style={{ color: "var(--text-3)" }}>Latest build: daily job alerts, built solo</span>
+            </span>
+            <ArrowUpRight size={16} className="shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" style={{ color: "var(--accent-text)" }} />
+          </a>
+
+          <div className="grid grid-cols-2 gap-3">
+            <button
+              onClick={() => scrollTo("startup")}
+              className="flex items-center justify-center gap-2 rounded-xl min-h-[48px] px-3 text-sm font-semibold"
+              style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(99,91,255,0.22)", color: "rgba(255,255,255,0.88)" }}
+            >
+              <Rocket size={15} style={{ color: "var(--accent-text)" }} /> My Startup
+            </button>
+            <button
+              onClick={() => scrollTo("library")}
+              className="flex items-center justify-center gap-2 rounded-xl min-h-[48px] px-3 text-sm font-semibold"
+              style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(99,91,255,0.22)", color: "rgba(255,255,255,0.88)" }}
+            >
+              <BookOpen size={15} style={{ color: "var(--accent-text)" }} /> PM Library
+            </button>
+          </div>
         </motion.div>
             </motion.div>
           )}

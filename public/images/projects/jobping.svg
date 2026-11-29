@@ -1,57 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1281 687" width="1281" height="687" role="img" aria-label="JobPing: 12,000 jobs scanned daily, the 25 best matches emailed at the hour you choose">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0820"/>
-      <stop offset="1" stop-color="#1a1140"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8b85ff"/>
-      <stop offset="1" stop-color="#4da3ff"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.82" cy="0.1" r="0.6">
-      <stop offset="0" stop-color="#635bff" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#635bff" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="1281" height="687" fill="url(#bg)"/>
-  <rect width="1281" height="687" fill="url(#glow)"/>
-
-  <text x="90" y="128" fill="#ffffff" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">JobPing</text>
-  <text x="90" y="178" fill="#b9b5e8" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">Set your search once. New jobs land in your inbox.</text>
-
-  <!-- flow cards -->
-  <g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="90"  y="250" width="330" height="200" rx="26" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
-    <text x="126" y="338" fill="url(#accent)" font-size="64" font-weight="800">12,000</text>
-    <text x="126" y="384" fill="#ffffff" font-size="26" font-weight="600">jobs scanned</text>
-    <text x="126" y="420" fill="#b9b5e8" font-size="20">career pages + job boards</text>
-
-    <rect x="475" y="250" width="330" height="200" rx="26" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
-    <text x="511" y="338" fill="url(#accent)" font-size="64" font-weight="800">25</text>
-    <text x="511" y="384" fill="#ffffff" font-size="26" font-weight="600">best matches</text>
-    <text x="511" y="420" fill="#b9b5e8" font-size="20">title, level, city, years</text>
-
-    <rect x="860" y="250" width="330" height="200" rx="26" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
-    <text x="896" y="338" fill="url(#accent)" font-size="64" font-weight="800">Daily</text>
-    <text x="896" y="384" fill="#ffffff" font-size="26" font-weight="600">email at your hour</text>
-    <text x="896" y="420" fill="#b9b5e8" font-size="20">only new jobs, one-tap apply</text>
-  </g>
-
-  <!-- arrows -->
-  <g stroke="#8b85ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M436 350 H458 M450 340 L460 350 L450 360"/>
-    <path d="M821 350 H843 M835 340 L845 350 L835 360"/>
-  </g>
-
-  <!-- footer pills -->
-  <g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#d9d6ff">
-    <rect x="90"  y="520" width="170" height="52" rx="26" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
-    <text x="175" y="554" text-anchor="middle">₹0 to run</text>
-    <rect x="280" y="520" width="240" height="52" rx="26" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
-    <text x="400" y="554" text-anchor="middle">GitHub Actions</text>
-    <rect x="540" y="520" width="220" height="52" rx="26" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
-    <text x="650" y="554" text-anchor="middle">Supabase</text>
-    <rect x="780" y="520" width="240" height="52" rx="26" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
-    <text x="900" y="554" text-anchor="middle">Live product</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1281 687" width="1281" height="687" role="img" aria-label="JobPing: set your search once and get new matching jobs in your inbox every morning">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e3e6f0" stroke-width="1"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f8fd"/><stop offset="1" stop-color="#eef0fb"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338ca"/><stop offset="1" stop-color="#7c6cf5"/></linearGradient>
+<linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#2a2a6a" flood-opacity="0.16"/></filter>
+<filter id="sh2" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#2a2a6a" flood-opacity="0.12"/></filter>
+</defs>
+<rect width="1281" height="687" fill="url(#bg)"/><rect width="1281" height="687" fill="url(#grid)" opacity="0.7"/>
+<g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><text x="640" y="92" text-anchor="middle" font-size="54" font-weight="800" fill="#14161f" letter-spacing="-1.5">JobPing: Jobs That Come to You</text><text x="640" y="140" text-anchor="middle" font-size="25" fill="#4a4f63">Set your search once. Get new matching jobs in your inbox every morning.</text></g><g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><text x="90" y="212" font-size="15" font-weight="700" fill="#6b7088" letter-spacing="1.5">12,000 OPEN JOBS, EVERY DAY</text><rect x="90" y="232" width="262" height="48" rx="14" fill="#fff" filter="url(#sh2)"/><circle cx="116" cy="256" r="9" fill="#16a34a"/><text x="138" y="263" font-size="19" font-weight="600" fill="#1f2333">Greenhouse</text><path d="M356 256 C 400 256, 410 372, 452 372" fill="none" stroke="#b9bdea" stroke-width="2.5" stroke-linecap="round"/><rect x="90" y="294" width="262" height="48" rx="14" fill="#fff" filter="url(#sh2)"/><circle cx="116" cy="318" r="9" fill="#0ea5e9"/><text x="138" y="325" font-size="19" font-weight="600" fill="#1f2333">Lever</text><path d="M356 318 C 400 318, 410 372, 452 372" fill="none" stroke="#b9bdea" stroke-width="2.5" stroke-linecap="round"/><rect x="90" y="356" width="262" height="48" rx="14" fill="#fff" filter="url(#sh2)"/><circle cx="116" cy="380" r="9" fill="#8b5cf6"/><text x="138" y="387" font-size="19" font-weight="600" fill="#1f2333">Ashby</text><path d="M356 380 C 400 380, 410 372, 452 372" fill="none" stroke="#b9bdea" stroke-width="2.5" stroke-linecap="round"/><rect x="90" y="418" width="262" height="48" rx="14" fill="#fff" filter="url(#sh2)"/><circle cx="116" cy="442" r="9" fill="#f59e0b"/><text x="138" y="449" font-size="19" font-weight="600" fill="#1f2333">SmartRecruiters</text><path d="M356 442 C 400 442, 410 372, 452 372" fill="none" stroke="#b9bdea" stroke-width="2.5" stroke-linecap="round"/><rect x="90" y="480" width="262" height="48" rx="14" fill="#fff" filter="url(#sh2)"/><circle cx="116" cy="504" r="9" fill="#ec4899"/><text x="138" y="511" font-size="19" font-weight="600" fill="#1f2333">Remote job boards</text><path d="M356 504 C 400 504, 410 372, 452 372" fill="none" stroke="#b9bdea" stroke-width="2.5" stroke-linecap="round"/></g><g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><path d="M440 262 H640 L612 372 L640 482 H440 Q430 372 440 262 Z" fill="url(#brand)" filter="url(#sh)"/>
+<text x="535" y="352" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">Smart match</text>
+<text x="535" y="384" text-anchor="middle" font-size="15" fill="#e4e1ff">job title</text>
+<text x="535" y="406" text-anchor="middle" font-size="15" fill="#e4e1ff">seniority · city</text>
+<text x="535" y="428" text-anchor="middle" font-size="15" fill="#e4e1ff">years of experience</text></g>
+<path d="M650 372 H712" stroke="#4338ca" stroke-width="4" stroke-linecap="round"/><path d="M702 360 L716 372 L702 384" fill="none" stroke="#4338ca" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><rect x="730" y="196" width="460" height="352" rx="24" fill="#fff" filter="url(#sh)"/><circle cx="772" cy="244" r="22" fill="url(#brand)"/><path d="M762 238 h20 v13 h-20z M762 238 l10 8 l10 -8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><text x="808" y="240" font-size="20" font-weight="800" fill="#14161f">Your daily JobPing</text><text x="808" y="262" font-size="14" fill="#7b8096">9:00 AM · only new jobs</text><rect x="1076" y="228" width="92" height="32" rx="16" fill="#e8f7ee"/><text x="1122" y="250" text-anchor="middle" font-size="15" font-weight="800" fill="#15803d">25 new</text><line x1="754" y1="288" x2="1166" y2="288" stroke="#eceef6"/><rect x="754" y="300" width="48" height="48" rx="12" fill="#4338ca" opacity="0.14"/><text x="778" y="331" text-anchor="middle" font-size="17" font-weight="800" fill="#4338ca">PM</text><text x="818" y="321" font-size="18" font-weight="700" fill="#14161f">Senior Product Manager</text><text x="818" y="342" font-size="14" fill="#6b7088">Razorpay · Bengaluru</text><rect x="1068" y="306" width="98" height="36" rx="10" fill="url(#brand)"/><text x="1117" y="329" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Apply</text><line x1="754" y1="368" x2="1166" y2="368" stroke="#eceef6"/><rect x="754" y="380" width="48" height="48" rx="12" fill="#0ea5e9" opacity="0.14"/><text x="778" y="411" text-anchor="middle" font-size="17" font-weight="800" fill="#0ea5e9">DA</text><text x="818" y="401" font-size="18" font-weight="700" fill="#14161f">Data Analyst</text><text x="818" y="422" font-size="14" fill="#6b7088">Swiggy · Remote</text><rect x="1068" y="386" width="98" height="36" rx="10" fill="url(#brand)"/><text x="1117" y="409" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Apply</text><line x1="754" y1="448" x2="1166" y2="448" stroke="#eceef6"/><rect x="754" y="460" width="48" height="48" rx="12" fill="#f59e0b" opacity="0.14"/><text x="778" y="491" text-anchor="middle" font-size="17" font-weight="800" fill="#f59e0b">SE</text><text x="818" y="481" font-size="18" font-weight="700" fill="#14161f">Software Engineer II</text><text x="818" y="502" font-size="14" fill="#6b7088">Atlassian · Hybrid</text><rect x="1068" y="466" width="98" height="36" rx="10" fill="url(#brand)"/><text x="1117" y="489" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Apply</text></g><g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#34385a"><rect x="188.0" y="590" width="150" height="46" rx="23" fill="#fff" stroke="#d9dcf0" filter="url(#sh2)"/><text x="263.0" y="619" text-anchor="middle">₹0 to run</text><rect x="356.0" y="590" width="330" height="46" rx="23" fill="#fff" stroke="#d9dcf0" filter="url(#sh2)"/><text x="521.0" y="619" text-anchor="middle">58 career pages + 6 job boards</text><rect x="704.0" y="590" width="388" height="46" rx="23" fill="#fff" stroke="#d9dcf0" filter="url(#sh2)"/><text x="898.0" y="619" text-anchor="middle">Next.js · Supabase · GitHub Actions</text></g></svg>
