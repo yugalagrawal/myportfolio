@@ -19,6 +19,7 @@ export interface ProjectItem {
   image?:        string;
   embedUrl?:     string;        // Google Drive /preview or YouTube embed
   externalLink?: string;
+  liveUrl?:      string;        // Live product, shown as a "Live site" button on the detail page
   postUrl?:      string;        // LinkedIn post (or similar) about the project, shown on the detail page
   sections?:     ProjectSection[];
   featured?:     boolean;
@@ -57,6 +58,41 @@ export const projects: ProjectItem[] = [
       {
         title:   "Build & Cost",
         content: "Built in under 30 minutes, with zero budget, by describing the idea to Claude Code in plain English.\n\n• Built with: Claude Code, Python, and the Telegram Bot API (via BotFather).\n• AI scoring: Gemini and Groq free tiers.\n• Runs on: GitHub Actions, with no server.\n• Cost: ₹0.\n\nBuilt for one user: me. It runs while I'm in meetings.",
+      },
+    ],
+  },
+  {
+    slug:        "jobping",
+    title:       "JobPing: Job Alerts That Come to You",
+    company:     "Personal · Live Product",
+    description: "Job hunting means ten tabs a day and the same search on repeat. I built a free product where you set your search once and get only the new, matching jobs in your inbox every morning. Live with real users, at ₹0 a month.",
+    metric:      "12,000",
+    metricLabel: "jobs scanned daily, ₹0 to run",
+    tags:        ["Live Product", "Next.js", "Supabase", "Email", "Automation", "0→1"],
+    type:        "Side Project",
+    image:       "/images/projects/jobping.svg",
+    liveUrl:     "https://jobpingbyyugal.vercel.app",
+    featured:    true,
+    sections: [
+      {
+        title:   "The Problem",
+        content: "Every job seeker runs the same loop: open LinkedIn, Naukri and a dozen career pages, re-type the same search, skim jobs already seen, and miss the one that was posted this morning.\n\nWhat people need is not another job board. It is the new, relevant jobs, delivered, with no effort.",
+      },
+      {
+        title: "The Product",
+        content: "Set up your search once, in a short chat-like flow, then get an email at the hour you choose.\n\n• Onboarding: name, job titles, remote or city, years and months of experience, email time. Defaults everywhere, done in two minutes.\n• Daily email: only new matches, at your hour, with one-tap apply and one-click unsubscribe.\n• Instant first results: finishing onboarding runs your search and emails the first 25 matches, so day one is never empty.\n• One-tap portal searches: buttons for LinkedIn, Naukri, Indeed and more that open with your search already filled in.\n• Top 100 companies: a filterable list of strong employers, refreshed weekly.",
+      },
+      {
+        title: "How It Works",
+        content: "1. Fetch: a scheduled job pulls about 12,000 openings from 58 company career pages and 6 remote job boards, once per run.\n2. Match: titles understand short forms (PM, SDE, SSE), and seniority, location and company filters apply.\n3. Read the job post: the experience a role asks for is read from its description, so a '7+ years' role is not shown to someone with 4.\n4. Fill to 25: if exact matches are too few, the search widens in steps (neighbouring seniority, related titles, other big cities).\n5. Deliver: an hourly job emails each person at their chosen hour and saves matches only after the email succeeds.",
+      },
+      {
+        title: "Product Calls That Mattered",
+        content: "• Honest results beat more results. A real user with 4 years of experience was shown a 7+ years role. I fixed the matching to read the job description instead of guessing from the title.\n• Never an empty first day. Running the search at the end of onboarding turns a signup into value in under a minute.\n• Less typing, more defaults. 10-digit phone, 9 AM email, name only.\n• Free to run on purpose. No paid APIs, so it can stay free for users.",
+      },
+      {
+        title: "Build & Cost",
+        content: "Built solo, end to end: product, UX, data pipeline, email and deployment.\n\n• Stack: Next.js 16, React 19, TypeScript, Tailwind, Supabase (email-code login and database), GitHub Actions for the schedule, Vercel for hosting.\n• Built with: Claude Code.\n• Cost: ₹0 a month.\n• Status: live, with real users, and the code is open on GitHub.",
       },
     ],
   },
