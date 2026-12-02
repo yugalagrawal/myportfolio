@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1281 687" width="1281" height="687" role="img" aria-label="Gaps of Apps: 53,500 Play Store reviews turned into 100 product ideas">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f8fd"/><stop offset="1" stop-color="#eef0fb"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338ca"/><stop offset="1" stop-color="#7c6cf5"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#2a2a6a" flood-opacity="0.16"/></filter>
+</defs>
+<rect width="1281" height="687" fill="url(#bg)"/>
+<g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<text x="640" y="92" text-anchor="middle" font-size="54" font-weight="800" fill="#14161f" letter-spacing="-1.5">Gaps of Apps</text>
+<text x="640" y="140" text-anchor="middle" font-size="25" fill="#4a4f63">What users hate in top Play Store apps, turned into product ideas.</text>
+<rect x="90" y="210" width="300" height="300" rx="24" fill="#fff" filter="url(#sh)"/>
+<text x="240" y="330" text-anchor="middle" font-size="72" font-weight="800" fill="#4338ca">208</text>
+<text x="240" y="372" text-anchor="middle" font-size="22" fill="#4a4f63">top apps, 20 countries</text>
+<text x="240" y="440" text-anchor="middle" font-size="22" fill="#6b7088">53,500 reviews read</text>
+<path d="M410 360 H500" stroke="#4338ca" stroke-width="4" stroke-linecap="round"/><path d="M488 348 L502 360 L488 372" fill="none" stroke="#4338ca" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520 250 H700 L672 360 L700 470 H520 Q510 360 520 250 Z" fill="url(#brand)" filter="url(#sh)"/>
+<text x="605" y="350" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">Complaint</text>
+<text x="605" y="384" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">patterns</text>
+<path d="M715 360 H800" stroke="#4338ca" stroke-width="4" stroke-linecap="round"/><path d="M788 348 L802 360 L788 372" fill="none" stroke="#4338ca" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="820" y="210" width="370" height="300" rx="24" fill="#fff" filter="url(#sh)"/>
+<text x="1005" y="330" text-anchor="middle" font-size="72" font-weight="800" fill="#4338ca">100</text>
+<text x="1005" y="372" text-anchor="middle" font-size="22" fill="#4a4f63">scored product ideas</text>
+<text x="1005" y="440" text-anchor="middle" font-size="22" fill="#6b7088">need · money · difficulty</text>
+</g>
+<g font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#34385a"><rect x="430" y="570" width="150" height="46" rx="23" fill="#fff" stroke="#d9dcf0"/><text x="505" y="599" text-anchor="middle">₹0 to run</text><rect x="598" y="570" width="250" height="46" rx="23" fill="#fff" stroke="#d9dcf0"/><text x="723" y="599" text-anchor="middle">Python + Node scrapers</text></g>
+</svg>

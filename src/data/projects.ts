@@ -62,6 +62,41 @@ export const projects: ProjectItem[] = [
     ],
   },
   {
+    slug:        "gaps-of-apps",
+    title:       "Gaps of Apps: Product Ideas from Play Store Reviews",
+    company:     "Personal · Research Project",
+    description: "Finding a product idea usually starts with a guess. I read 53,500 reviews of 208 top Play Store apps across 20 countries, found what users keep complaining about, and turned it into 100 scored product ideas. Free to run, with a story-style report.",
+    metric:      "100",
+    metricLabel: "scored ideas from 53,500 reviews, ₹0",
+    tags:        ["Research", "Product Discovery", "Python", "Data", "0→1"],
+    type:        "Side Project",
+    image:       "/images/projects/gaps-of-apps.svg",
+    liveUrl:     "https://gapsofappsbyyugal.vercel.app",
+    featured:    true,
+    sections: [
+      {
+        title:   "The Problem",
+        content: "Most product ideas start as a hunch. But the best signal is already public: millions of users telling top apps exactly what is broken, in their reviews.\n\nI wanted a free, repeatable way to turn those complaints into ideas worth building.",
+      },
+      {
+        title: "What I Did",
+        content: "• Collected the top 100 charts and 208 apps across 20 countries from Google Play.\n• Read 53,500 reviews (the 250 most relevant per app) and grouped the complaints into patterns.\n• Checked search demand with autocomplete and Google Trends as an estimate of interest.\n• Scored each gap on need, money and difficulty, then ranked 100 product ideas.",
+      },
+      {
+        title: "What Came Out",
+        content: "A single-file report told as a 9-chapter story: a dot grid of all apps, a keyword cloud, a complaint journey, and a ranked ideas podium with top-10 cards and a roadmap.\n\nTop ideas cluster in AI video credits, short-drama apps, dating and ad-free utilities. The first ones I would validate: ClipCredits, a private offline PDF suite, and an honest TV remote.",
+      },
+      {
+        title: "Honest Limits",
+        content: "• Keyword demand is an estimate, not exact.\n• Reviews are from the US store in English only.\n• Need and money scores are my judgement, not measured.\n• Lending, crypto and gambling ideas are excluded on purpose.",
+      },
+      {
+        title: "Build & Cost",
+        content: "Built solo with Claude Code: Node and Python scrapers, analysis scripts and a hand-built HTML report. No paid APIs, ₹0 to run, and it can be re-run for more apps or countries.",
+      },
+    ],
+  },
+  {
     slug:        "logistics-radar",
     title:       "Logistics Radar: My AI Research Bot",
     company:     "Personal · AI Tool",
