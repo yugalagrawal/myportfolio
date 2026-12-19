@@ -80,9 +80,9 @@ export const experience: ExperienceItem[] = [
     keywords:    ["eCommerce", "Startup India", "Shark Tank India"],
     description: "Founded a books marketplace and grew it into a merchant and logistics suite.",
     bullets: [
-      "**Scaled to 10K+ users**, ~**52K orders** and **INR 3Cr+ GMV** with no marketing spend, leading a 12-member team.",
-      "**Won an INR 5L UP Government grant** and incubation at **Sparkle, Mathura**; built three revenue streams to ~**INR 5L** net revenue.",
-      "**Reached the Shark Tank India Season 1 pre-finals.**",
+      "**Scaled to 10K+ users** with no marketing spend, leading the cross-functional team.",
+      "**Won an INR 5L UP Government grant** and incubation at **Sparkle, Mathura**; built multiple revenue streams.",
+      "**Reached the Shark Tank India pre-finals.**",
     ],
     url: "https://www.nogozo.com",
   },
