@@ -23,8 +23,8 @@ export const profile = {
   locationNative: "Native: Agra",
   email: "yugalagrawal11@gmail.com",
   // Served from /public so the Resume buttons download directly (no redirect)
-  resumeUrl: "/YugalAgarwal_Resume_Sept26.pdf",
-  resumeFileName: "YugalAgarwal_Resume_Sept26.pdf",
+  resumeUrl: "/YugalAgarwal_Resume.pdf",
+  resumeFileName: "YugalAgarwal_Resume.pdf",
 
   socials: {
     linkedin: "https://www.linkedin.com/in/yugal11/",
